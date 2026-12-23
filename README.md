@@ -1,35 +1,21 @@
 # Local osu! server
 
-Just imagine normal bancho, but you can have multiple profiles and funorange speed up maps ranked!
+this was the project that really kicked off my drive to become not only a better software developer, but a real maintainer of something others enjoyed. i've forever loved and treasured this repo because of the progress and effort it took to get to this point.
 
-# Purpose
-Main purpose of this server is that it can replicate the bancho like experiences with lbs and ranking, but also have its own cool little features, like osu!trainer rankings. The idea for the server is so that anyone can run it on any machine (aiming user friendly) without having the hassle of nginx, certificates, linux, etc.
+even with the new tools and workflows i have nowadays, i don't see myself coming back to this project, but i give it to those who've considered my repo as a foundation for their own project idea. it's truly an honor.
 
-Why do I even care for this server? Well when I got restricted on osu! back in 2018, I wanted to feel the bancho experience like gaining ranks and such without breaking rules while being restricted, that same idea came back to me this year (2021) and now that I have the knowledge I can finally bring that to reality.
+## looking for something modern?
 
-# LOS V3
-The current version you are seeing works and the set up still works. I'm just currently working on a newer version of LOS seperate from this repository. To stay up to date with it, [check it out here](https://github.com/Local-osu-Server?view_as=public) & since the server is getting some traction, [I made a discord sever!](https://discord.gg/KcgTtV25En) Any questions related to setting up the server, dealing with errors, or anything else, ask me through there (thats the best way to contact me).
+check out [osu-echo](https://github.com/ptrchain/osu-echo), a great, more up to date take on what this repo set out to do.
 
-# Windows Setup
-1. Install python, specifically [python3.9.5](https://www.python.org/downloads/release/python-395/)! [64-bit download](https://www.python.org/ftp/python/3.9.5/python-3.9.5-amd64.exe), [32-bit download](https://www.python.org/ftp/python/3.9.5/python-3.9.5.exe) 
+and to its creator, [ptrchain](https://github.com/ptrchain), thank you for keeping this space alive!
 
-~~2. You will most likely need to uninstall python3.10 from your system, due to instability~~
+## looking for something a little different?
 
-3. Download [the code](https://github.com/coverosu/local-osu-server/archive/refs/heads/main.zip) and extract to a folder
+if you are interested in something in the same ballpark but kinda different, like if mcosu, osu!stable and more features were combined into one client, consider playing on [neki](https://nekigame.nekiak.com/)!
 
-4. Open the folder and double click the `main.py` file, from there the rest of the instructions are there for you to read and you should be good to go! (Note: most important information you will want to fill in is the paths, osu api key, and osu daily api key!)
+i also work on a patcher for it, [nekiplus](https://github.com/jeevanjohnson/nekiplus), that adds more quality of life features on top!
 
-5. Just a note, when doing the `-devserver` method be sure to put the domain `coverbancho.tk` in as the domain, all this does is allow all osu! connections be redirected to your localhost.
+## before you go
 
-# Linux Setup
-coming soon
-
-# Reminders
-Any unknown errors you see when setting up or just playing, please report them to me on discord `cover#0675` :)
-
-To make/play with different profiles, when logging in be sure to put the username of the profile you want to play/make and it will automaticly make/go onto the profile.
-
-# Huge TODOS(?)
-
-- Support other modes?
-- switch to sqlite rather then use json as db
+if you are reading this, please don't stop releasing what you make. who knows where it'll take you, or those around you.
